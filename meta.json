@@ -1,0 +1,57 @@
+{
+ "id": "w366",
+ "repo": "shuryoheizenjo",
+ "repository": "https://github.com/boku-kai/shuryoheizenjo",
+ "title": "秋涼平善帖",
+ "writer": "張芝",
+ "script": "章草",
+ "era": "後漢",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1140496",
+   "title": "昭和法帖大系.巻9",
+   "year": 1942,
+   "source": "https://dl.ndl.go.jp/pid/1140496",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140496/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1140496/images/005-1.jpg",
+     "thumb": "ndl/1140496/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140496/R0000005",
+     "width": 3340,
+     "height": 2759,
+     "rect": [
+      1740,
+      370,
+      1080,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1140496/images/005-2.jpg",
+     "thumb": "ndl/1140496/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140496/R0000005",
+     "width": 3340,
+     "height": 2759,
+     "rect": [
+      1060,
+      370,
+      470,
+      2060
+     ]
+    }
+   ]
+  }
+ ]
+}
